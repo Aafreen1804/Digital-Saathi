@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Digital Saathi</string>
+    <string name="accessibility_service_description">Allows Digital Saathi to read selected text and visible UI labels only when you tap the floating widget, and insert converted text back into your active app. Passwords, OTPs, and PINs are never read.</string>
+</resources>
